@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | St. David Kingdom Academy</title>
+
+  <!-- === STYLING === -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #333;
+      background-color: #f8f9fa;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: #0b1d4d;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    .logo {
+      color: #f0c13b;
+      font-family: 'Poppins', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .nav-links li {
+      position: relative;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #fff;
+      padding: 10px 20px;
+      display: block;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #f0c13b;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background: #fff;
+      min-width: 200px;
+      top: 40px;
+      border-radius: 5px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .dropdown-content li a {
+      color: #0b1d4d;
+      padding: 10px;
+    }
+
+    .dropdown-content li a:hover {
+      background: #f0c13b;
+      color: #fff;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* ===== PAGE HEADER ===== */
+    .page-header {
+      background: linear-gradient(rgba(11,29,77,0.7), rgba(11,29,77,0.7)), url('images/about-banner.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 150px 20px 80px;
+      margin-top: 70px;
+    }
+
+    .page-header h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2.5rem;
+      color: #f0c13b;
+    }
+
+    /* ===== CONTENT ===== */
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .container h2 {
+      color: #0b1d4d;
+      margin-bottom: 10px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .container p {
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      width: 300px;
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #0b1d4d;
+      margin-bottom: 10px;
+    }
+
+    .card a {
+      display: inline-block;
+      background: #f0c13b;
+      color: #0b1d4d;
+      padding: 8px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .card a:hover {
+      background: #0b1d4d;
+      color: #fff;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #0b1d4d;
+      color: #f0c13b;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">St. David Kingdom Academy</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+
+        <li class="dropdown">
+          <a href="about.html" class="active">About Us ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="overview.html">Overview & FAQs</a></li>
+            <li><a href="history.html">School History</a></li>
+            <li><a href="bom-pta.html">BOM & PTA</a></li>
+            <li><a href="service-charter.html">Service Charter</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="alumni.html">Alumni Community</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="academics.html">Academics ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="teachers.html">Our Teachers</a></li>
+            <li><a href="kcse-results.html">KCSE Results</a></li>
+            <li><a href="kcse-timetable.html">KCSE Timetable</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="updates.html">Updates ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="news.html">News & Articles</a></li>
+            <li><a href="tenders.html">Tenders</a></li>
+            <li><a href="jobs.html">Job Vacancies</a></li>
+          </ul>
+        </li>
+
+        <li><a href="cbe.html">CBE</a></li>
+        <li><a href="enrol.html">Enrol</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>About St. David Kingdom Academy</h1>
+    <p>Dedicated to nurturing excellence and character since inception.</p>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="container fade-in">
+    <h2>Welcome Message</h2>
+    <p>
+      At St. David Kingdom Academy, we believe that education goes beyond books — it’s about nurturing young minds
+      to be disciplined, confident, and creative thinkers. We are committed to producing morally upright, responsible,
+      and future-ready citizens.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Overview & FAQs</h3>
+        <p>Get a quick look at who we are, our values, and frequently asked questions.</p>
+        <a href="overview.html">Read More</a>
+      </div>
+
+      <div class="card">
+        <h3>School History</h3>
+        <p>Discover our humble beginnings and the journey that made us who we are today.</p>
+        <a href="history.html">Read More</a>
+      </div>
+
+      <div class="card">
+        <h3>BOM & PTA</h3>
+        <p>Meet our dedicated Board of Management and Parent-Teacher Association.</p>
+        <a href="bom-pta.html">Read More</a>
+      </div>
+
+      <div class="card">
+        <h3>Service Charter</h3>
+        <p>See our commitments to students, parents, and the community.</p>
+        <a href="service-charter.html">Read More</a>
+      </div>
+
+      <div class="card">
+        <h3>School Gallery</h3>
+        <p>Explore our vibrant school life through images of events, sports, and academics.</p>
+        <a href="gallery.html">View Gallery</a>
+      </div>
+
+      <div class="card">
+        <h3>Alumni Community</h3>
+        <p>Stay connected with our past students who continue to inspire future generations.</p>
+        <a href="alumni.html">Visit Alumni</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 St. David Kingdom Academy | All Rights Reserved</p>
+    <p>Contact: 0745365756 | Email: dadrisdesigners@gmail.com</p>
+  </footer>
+
+  <!-- === JAVASCRIPT === -->
+  <script>
+    // Fade-in scroll animation
+    const fadeElements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    fadeElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
+

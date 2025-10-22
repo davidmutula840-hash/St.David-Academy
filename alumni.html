@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alumni Community - St. David Kingdom Academy</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      background-color: #0d47a1;
+      color: #fff;
+      padding: 15px 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      background: url('images/alumni-banner.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 42px;
+    }
+
+    /* ===== INTRO SECTION ===== */
+    .intro {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .intro h2 {
+      color: #0d47a1;
+      margin-bottom: 15px;
+    }
+    .intro p {
+      color: #555;
+      font-size: 1.05em;
+      line-height: 1.6;
+    }
+
+    /* ===== ALUMNI GRID ===== */
+    .alumni-grid {
+      max-width: 1100px;
+      margin: 50px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 0 20px;
+    }
+    .alumni-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+    .alumni-card:hover {
+      transform: translateY(-5px);
+    }
+    .alumni-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #0d47a1;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+    .alumni-card h3 {
+      color: #0d47a1;
+      margin: 10px 0 5px;
+    }
+    .alumni-card p {
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    /* ===== JOIN SECTION ===== */
+    .join {
+      text-align: center;
+      padding: 50px 20px;
+      background: #0d47a1;
+      color: white;
+    }
+    .join h2 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    .join p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+    }
+    .join a {
+      background: #ffcc00;
+      color: #0d47a1;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .join a:hover {
+      background: #ffd633;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="overview.html">Overview</a>
+      <a href="history.html">History</a>
+      <a href="bom-pta.html">B.O.M & P.T.A</a>
+      <a href="service-charter.html">Service Charter</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="enrol.html">Enrol</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <div class="hero">
+    <h1>Alumni Community</h1>
+  </div>
+
+  <!-- ===== INTRO ===== -->
+  <div class="intro">
+    <h2>Once a Student, Always Family</h2>
+    <p>
+      The Alumni Community of St. David Kingdom Academy brings together past students who continue to inspire
+      and support our school’s vision. Our alumni are leaders, innovators, and professionals making a difference
+      in their communities. Join us as we celebrate achievements and nurture mentorship for future generations.
+    </p>
+  </div>
+
+  <!-- ===== ALUMNI GRID ===== -->
+  <div class="alumni-grid">
+    <div class="alumni-card">
+      <img src="images/alumni1.jpg" alt="Alumni 1">
+      <h3>Sarah Wanjiku</h3>
+      <p>Class of 2018<br>Currently: Medical Doctor</p>
+    </div>
+    <div class="alumni-card">
+      <img src="images/alumni2.jpg" alt="Alumni 2">
+      <h3>Kevin Otieno</h3>
+      <p>Class of 2019<br>Currently: Software Engineer</p>
+    </div>
+    <div class="alumni-card">
+      <img src="images/alumni3.jpg" alt="Alumni 3">
+      <h3>Mary Achieng</h3>
+      <p>Class of 2020<br>Currently: Lecturer</p>
+    </div>
+    <div class="alumni-card">
+      <img src="images/alumni4.jpg" alt="Alumni 4">
+      <h3>James Kariuki</h3>
+      <p>Class of 2017<br>Currently: Entrepreneur</p>
+    </div>
+  </div>
+
+  <!-- ===== JOIN SECTION ===== -->
+  <div class="join">
+    <h2>Join Our Alumni Network</h2>
+    <p>Stay connected, inspire others, and contribute to the growth of our school community.</p>
+    <a href="alumni-register.html">Contact Us to Register</a>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 St. David Kingdom Academy | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

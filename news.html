@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News & Articles - St. David Kingdom Academy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f6fa;
+      color: #333;
+    }
+    header {
+      background-color: #002147;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav ul li a:hover {
+      color: #f4c542;
+    }
+
+    .banner {
+      background: url('images/news-banner.jpg') center/cover no-repeat;
+      height: 220px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 0 0 8px rgba(0,0,0,0.5);
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 40px 10%;
+    }
+
+    .main-news {
+      flex: 0 0 68%;
+    }
+
+    .featured-article {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin-bottom: 30px;
+    }
+    .featured-article img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .featured-article .text {
+      padding: 20px;
+    }
+    .featured-article h2 {
+      color: #002147;
+      margin-bottom: 10px;
+    }
+    .featured-article p {
+      line-height: 1.6;
+    }
+    .featured-article button {
+      background-color: #f4c542;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .featured-article button:hover {
+      background-color: #002147;
+      color: white;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .news-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .news-card:hover {
+      transform: translateY(-5px);
+    }
+    .news-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .news-card .text {
+      padding: 15px;
+    }
+    .news-card h3 {
+      color: #002147;
+      margin-bottom: 10px;
+    }
+    .news-card p {
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    .sidebar {
+      flex: 0 0 28%;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      height: fit-content;
+    }
+    .sidebar h3 {
+      color: #002147;
+      border-bottom: 2px solid #f4c542;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    .sidebar ul li {
+      margin: 10px 0;
+    }
+    .sidebar ul li a {
+      text-decoration: none;
+      color: #333;
+    }
+    .sidebar ul li a:hover {
+      color: #002147;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #002147;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    /* Popup styling */
+    .popup {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+    .popup-content {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 700px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      text-align: left;
+      animation: fadeIn 0.3s ease;
+      position: relative;
+    }
+    .popup-content h2 {
+      color: #002147;
+    }
+    .popup-content p {
+      line-height: 1.7;
+      margin-top: 10px;
+    }
+    .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      background: #f4c542;
+      color: black;
+      border: none;
+      border-radius: 50%;
+      font-weight: bold;
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+    }
+    .close-btn:hover {
+      background: #002147;
+      color: rgb(228, 197, 22);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 900px) {
+      .content {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .main-news, .sidebar {
+        flex: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>St. David Kingdom Academy</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="updates.html" style="color:#f4c542;">Updates</a></li>
+        <li><a href="cbe.html">CBE</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="enrol.html">Enrol</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="banner">News & Articles</div>
+
+  <section class="content">
+    <div class="main-news">
+      <div class="featured-article">
+        <img src="images/featured-news.jpg" alt="Featured News">
+        <div class="text">
+          <h2>St. David Academy Launches New Science Lab</h2>
+          <p>Our school proudly unveils a modern, fully equipped science laboratory aimed at fostering creativity and innovation among learners...</p>
+          <button onclick="openPopup('lab')">Read More</button>
+        </div>
+      </div>
+
+      <div class="news-grid">
+        <div class="news-card">
+          <img src="images/news1.jpg" alt="">
+          <div class="text">
+            <h3>Sports Day 2025 Highlights</h3>
+            <p>Our annual sports day was filled with energy and teamwork...</p>
+            <button onclick="openPopup('sports')">Read More</button>
+          </div>
+        </div>
+        <div class="news-card">
+          <img src="images/news2.jpg" alt="">
+          <div class="text">
+            <h3>Academic Excellence Awarded</h3>
+            <p>Outstanding students were recognized for their stellar performance...</p>
+            <button onclick="openPopup('awards')">Read More</button>
+          </div>
+        </div>
+        <div class="news-card">
+          <img src="images/news3.jpg" alt="">
+          <div class="text">
+            <h3>Tree Planting Initiative</h3>
+            <p>In partnership with local NGOs, our students planted over 500 trees...</p>
+            <button onclick="openPopup('trees')">Read More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Academic News</a></li>
+        <li><a href="#">Sports & Events</a></li>
+        <li><a href="#">Community Work</a></li>
+        <li><a href="#">Staff Updates</a></li>
+        <li><a href="#">Alumni Stories</a></li>
+      </ul>
+    </aside>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 St. David Kingdom Academy. All rights reserved.</p>
+  </footer>
+
+  <!-- POPUP STRUCTURE -->
+  <div class="popup" id="popup">
+    <div class="popup-content" id="popup-content">
+      <button class="close-btn" onclick="closePopup()">×</button>
+      <h2 id="popup-title"></h2>
+      <p id="popup-body"></p>
+    </div>
+  </div>
+
+  <script>
+    const articles = {
+      lab: {
+        title: "St. David Academy Launches New Science Lab",
+        body: "The newly launched science laboratory at St. David Kingdom Academy is designed to give students hands-on experience in experiments across Physics, Chemistry, and Biology. The lab is fully equipped with modern apparatus and safety facilities, encouraging learners to explore practical science with confidence."
+      },
+      sports: {
+        title: "Sports Day 2025 Highlights",
+        body: "Sports Day 2025 was an electrifying event featuring inter-house competitions in athletics, football, volleyball, and traditional games. The Blue House emerged as the overall winner, demonstrating teamwork, sportsmanship, and passion. The day concluded with staff vs students football match full of laughter and energy."
+      },
+      awards: {
+        title: "Academic Excellence Awarded",
+        body: "The Academic Awards Ceremony celebrated the top performers across all classes. Certificates and trophies were presented to students who excelled in KCSE mock exams and continuous assessments. The school’s principal commended both students and teachers for their hard work and consistency."
+      },
+      trees: {
+        title: "Tree Planting Initiative",
+        body: "As part of our environmental awareness campaign, the school joined hands with local environmental groups to plant 500 indigenous trees around the compound. This initiative aims to promote sustainability, beautify the school, and educate learners about environmental conservation."
+      }
+    };
+
+    function openPopup(key) {
+      document.getElementById('popup-title').textContent = articles[key].title;
+      document.getElementById('popup-body').textContent = articles[key].body;
+      document.getElementById('popup').style.display = 'flex';
+    }
+
+    function closePopup() {
+      document.getElementById('popup').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

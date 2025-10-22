@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tenders - St. David Kingdom Academy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f6fa;
+      color: #333;
+    }
+    header {
+      background-color: #002147;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav ul li a:hover {
+      color: #f4c542;
+    }
+
+    .banner {
+      background: url('images/tenders-banner.jpg') center/cover no-repeat;
+      height: 220px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 0 0 8px rgba(0,0,0,0.5);
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 40px 10%;
+    }
+
+    .tender-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      margin-bottom: 25px;
+      transition: transform 0.3s ease;
+    }
+    .tender-card:hover {
+      transform: translateY(-5px);
+    }
+    .tender-card h3 {
+      color: #002147;
+      margin-bottom: 10px;
+    }
+    .tender-card p {
+      line-height: 1.6;
+    }
+    .tender-info {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-top: 10px;
+      font-size: 0.9em;
+      color: #666;
+    }
+    .tender-card button {
+      background-color: #f4c542;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    .tender-card button:hover {
+      background-color: #002147;
+      color: white;
+    }
+
+    footer {
+      background-color: #002147;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 800px) {
+      .tender-info {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>St. David Kingdom Academy</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="updates.html" style="color:#f4c542;">Updates</a></li>
+        <li><a href="cbe.html">CBE</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="enrol.html">Enrol</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="banner">Tenders</div>
+
+  <section class="container">
+    <h2 style="color:#002147; margin-bottom:20px;">Open Tenders</h2>
+
+    <div class="tender-card">
+      <h3>Supply of School Furniture 2025</h3>
+      <p>St. David Kingdom Academy invites qualified suppliers to bid for the supply and delivery of school furniture including desks, chairs, and office tables for the upcoming academic year.</p>
+      <div class="tender-info">
+        <span><strong>Closing Date:</strong> November 25, 2025</span>
+        <span><strong>Reference No:</strong> SDKA/PROC/025</span>
+      </div>
+      <button onclick="alert('Downloading Tender Document...')">Download Document</button>
+    </div>
+
+    <div class="tender-card">
+      <h3>Provision of School Transport Services</h3>
+      <p>Registered and licensed transport companies are invited to bid for provision of school bus transport for day scholars within Nairobi and its environs.</p>
+      <div class="tender-info">
+        <span><strong>Closing Date:</strong> December 10, 2025</span>
+        <span><strong>Reference No:</strong> SDKA/TRANS/032</span>
+      </div>
+      <button onclick="alert('Downloading Tender Document...')">Download Document</button>
+    </div>
+
+    <h2 style="color:#002147; margin:40px 0 20px;">Closed Tenders</h2>
+
+    <div class="tender-card">
+      <h3>Supply of Laboratory Equipment</h3>
+      <p>This tender for the supply of laboratory equipment closed on August 15, 2025. Evaluation is in progress.</p>
+      <div class="tender-info">
+        <span><strong>Status:</strong> Under Evaluation</span>
+        <span><strong>Reference No:</strong> SDKA/LAB/015</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 St. David Kingdom Academy. All rights reserved.</p>
+  </footer>
+</body>
+</html>

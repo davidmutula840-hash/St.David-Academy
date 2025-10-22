@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B.O.M & P.T.A - Makongeni Secondary School</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      background-color: #0d47a1;
+      color: #fff;
+      padding: 15px 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: url('images/bom-banner.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 42px;
+    }
+
+    /* ===== TEAM SECTIONS ===== */
+    section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #0d47a1;
+      margin-bottom: 30px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+      text-align: center;
+    }
+
+    .member {
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .member img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #0d47a1;
+      margin-bottom: 10px;
+    }
+
+    .member h3 {
+      color: #0d47a1;
+      margin: 10px 0 5px;
+    }
+
+    .member p {
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="overview.html">Overview</a>
+      <a href="history.html">History</a>
+      
+      <a href="departments.html">Departments</a>
+      <a href="kcse_results.html">KCSE Results</a>
+      <a href="bom-pta.html">B.O.M & P.T.A</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <div class="hero">
+    <h1>B.O.M & P.T.A Members</h1>
+  </div>
+
+  <!-- ===== B.O.M SECTION ===== -->
+  <section>
+    <h2>Board of Management (B.O.M)</h2>
+    <div class="team-grid">
+      <div class="member">
+        <img src="images/bom1.jpg" alt="Chairperson">
+        <h3>Mr. John Mwangi</h3>
+        <p>Chairperson</p>
+      </div>
+
+      <div class="member">
+        <img src="images/bom2.jpg" alt="Secretary">
+        <h3>Mrs. Jane Wanjiku</h3>
+        <p>Secretary</p>
+      </div>
+
+      <div class="member">
+        <img src="images/bom3.jpg" alt="Treasurer">
+        <h3>Mr. Peter Otieno</h3>
+        <p>Treasurer</p>
+      </div>
+
+      <div class="member">
+        <img src="images/bom4.jpg" alt="Member">
+        <h3>Mrs. Lucy Kimani</h3>
+        <p>Member</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PTA SECTION ===== -->
+  <section>
+    <h2>Parents Teachers Association (P.T.A)</h2>
+    <div class="team-grid">
+      <div class="member">
+        <img src="images/pta1.jpg" alt="Chairperson">
+        <h3>Mr. Samuel Njoroge</h3>
+        <p>Chairperson</p>
+      </div>
+
+      <div class="member">
+        <img src="images/pta2.jpg" alt="Vice Chair">
+        <h3>Mrs. Beatrice Oloo</h3>
+        <p>Vice Chairperson</p>
+      </div>
+
+      <div class="member">
+        <img src="images/pta3.jpg" alt="Secretary">
+        <h3>Mr. David Kibet</h3>
+        <p>Secretary</p>
+      </div>
+
+      <div class="member">
+        <img src="images/pta4.jpg" alt="Treasurer">
+        <h3>Mrs. Mary Njoki</h3>
+        <p>Treasurer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 Makongeni Secondary School | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

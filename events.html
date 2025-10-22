@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upcoming Events | St. David Kingdom Academy</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f4f5f7;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 15px 0;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('images/events-banner.jpg') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    /* Event Section */
+    .events-section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .event-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .event-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .event-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .event-info {
+      padding: 20px;
+    }
+
+    .event-info h3 {
+      color: #1e3a8a;
+      margin-bottom: 8px;
+    }
+
+    .date {
+      color: #555;
+      font-weight: bold;
+      font-size: 0.9em;
+      margin-bottom: 10px;
+    }
+
+    .event-info p {
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="academics.html">Academics</a>
+    <a href="updates.html">Updates</a>
+    <a href="cbe.html">CBE</a>
+    <a href="contact.html">Contact</a>
+    <a href="enrol.html">Enrol</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Upcoming Events</h1>
+    <p>Stay connected with our latest activities, celebrations, and academic programs.</p>
+  </section>
+
+  <!-- Events Section -->
+  <section class="events-section">
+    <div class="events-grid">
+
+      <div class="event-card">
+        <img src="images/founders-day.jpg" alt="Founders Day">
+        <div class="event-info">
+          <h3>Founders’ Day Celebration</h3>
+          <div class="date">📅 November 25, 2025</div>
+          <p>Join us as we celebrate the school’s achievements and honor our founders for their vision and leadership.</p>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <img src="images/prize-giving.jpg" alt="Prize Giving Day">
+        <div class="event-info">
+          <h3>Annual Prize Giving Day</h3>
+          <div class="date">📅 December 10, 2025</div>
+          <p>Recognizing excellence among our students in academics, leadership, and extracurricular activities.</p>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <img src="images/science-fair.jpg" alt="Science Fair">
+        <div class="event-info">
+          <h3>Science & Innovation Fair</h3>
+          <div class="date">📅 January 15, 2026</div>
+          <p>A showcase of creativity and innovation by our students across science and technology disciplines.</p>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <img src="images/career-day.jpg" alt="Career Day">
+        <div class="event-info">
+          <h3>Career Guidance Day</h3>
+          <div class="date">📅 February 8, 2026</div>
+          <p>Inviting professionals to inspire our learners as they plan their future academic and career paths.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 St. David Kingdom Academy | Designed by Dadris Designers
+  </footer>
+
+</body>
+</html>

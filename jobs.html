@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Vacancies | St. David Kingdom Academy</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+  }
+
+  /* === NAVIGATION BAR === */
+  nav {
+    background-color: #002147;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  nav .logo {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  nav ul li a:hover {
+    color: #f0c808;
+  }
+
+  /* === HEADER === */
+  header {
+    text-align: center;
+    background-color: #f0c808;
+    color: #002147;
+    padding: 50px 20px;
+  }
+
+  /* === JOB LISTINGS === */
+  .jobs-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .job-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  .job-card:hover {
+    transform: scale(1.02);
+  }
+
+  .job-card h3 {
+    color: #002147;
+    margin-bottom: 10px;
+  }
+
+  .job-card p {
+    color: #555;
+    line-height: 1.5;
+  }
+
+  .job-card button {
+    background-color: #002147;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+
+  .job-card button:hover {
+    background-color: #f0c808;
+    color: #002147;
+  }
+
+  /* === EMPTY STATE === */
+  .no-vacancies {
+    text-align: center;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    color: #555;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .no-vacancies h3 {
+    color: #002147;
+    margin-bottom: 10px;
+  }
+
+  /* === MODAL POPUP === */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+  }
+
+  .modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+  }
+
+  .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    font-size: 22px;
+    color: #002147;
+  }
+
+  footer {
+    text-align: center;
+    background-color: #002147;
+    color: #fff;
+    padding: 15px;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="logo">St. David Kingdom Academy</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="academics.html">Academics</a></li>
+    <li><a href="updates.html">Updates</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header>
+  <h1>Job Vacancies</h1>
+  <p>Join our team and make a difference in shaping young minds</p>
+</header>
+
+<!-- JOBS SECTION -->
+<section class="jobs-section" id="jobsSection">
+  <div class="job-card">
+    <h3>Mathematics Teacher</h3>
+    <p><strong>Department:</strong> Science & Mathematics</p>
+    <p><strong>Deadline:</strong> November 15, 2025</p>
+    <p>We are looking for a qualified Mathematics teacher with experience in handling Form 1–4 classes.</p>
+    <button onclick="openModal('Mathematics Teacher')">View Details</button>
+  </div>
+
+  <div class="job-card">
+    <h3>School Counselor</h3>
+    <p><strong>Department:</strong> Guidance & Counseling</p>
+    <p><strong>Deadline:</strong> October 30, 2025</p>
+    <p>We seek a compassionate counselor to guide and mentor our students through personal and academic challenges.</p>
+    <button onclick="openModal('School Counselor')">View Details</button>
+  </div>
+</section>
+
+<!-- EMPTY STATE -->
+<section class="jobs-section" id="noVacancies" style="display: none;">
+  <div class="no-vacancies">
+    <h3>No Vacancies Available</h3>
+    <p>Currently, there are no open job positions. Please check back later or follow our school’s social pages for updates.</p>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="jobModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="jobTitle"></h2>
+    <p id="jobDesc">Detailed job description will appear here.</p>
+    <button onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  &copy; 2025 St. David Kingdom Academy. All rights reserved.
+</footer>
+
+<script>
+let hasJobs = true; // change to false when no jobs are available
+
+if (!hasJobs) {
+  document.getElementById('jobsSection').style.display = 'none';
+  document.getElementById('noVacancies').style.display = 'block';
+}
+
+function openModal(jobTitle) {
+  document.getElementById('jobModal').style.display = 'flex';
+  document.getElementById('jobTitle').innerText = jobTitle + " Position";
+  document.getElementById('jobDesc').innerText =
+    "Requirements: Bachelor’s degree in Education or relevant field, TSC registered, 3+ years experience. " +
+    "Submit your application to dadrisdesigners@gmail.com or contact 0745365756 for inquiries.";
+}
+function closeModal() {
+  document.getElementById('jobModal').style.display = 'none';
+}
+</script>
+
+</body>
+</html>

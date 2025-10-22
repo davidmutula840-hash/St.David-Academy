@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enrollment | St. David Kingdom Academy</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <style>
+    /* === LOCAL STYLING FOR ENROL PAGE === */
+
+    .hero.enrol-hero {
+      background: url('images/students1.jpg') center center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero.enrol-hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .hero.enrol-hero .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero.enrol-hero h2 {
+      font-size: 2.2em;
+      font-weight: 700;
+    }
+    .hero.enrol-hero span {
+      color: #ffcc00;
+    }
+
+    /* ENROLL SECTION */
+    .enrol-section {
+      padding: 60px 10%;
+      background: #f9fafb;
+    }
+    .enrol-section .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+      background: #fff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+    .enrol-section img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .enrol-form .form-group {
+      margin-bottom: 18px;
+    }
+    .enrol-form label {
+      font-weight: 600;
+      color: #333;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .enrol-form input,
+    .enrol-form select,
+    .enrol-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-family: 'Open Sans', sans-serif;
+      transition: 0.3s;
+    }
+    .enrol-form input:focus,
+    .enrol-form select:focus,
+    .enrol-form textarea:focus {
+      border-color: #0077cc;
+      box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.2);
+      outline: none;
+    }
+    .enrol-form button {
+      background: #0077cc;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .enrol-form button:hover {
+      background: #a38b00;
+    }
+    @media(max-width: 900px) {
+      .enrol-section .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="logo">
+      <img src="images/logo.jpg" alt="School Logo">
+      <h1>St. David Kingdom Academy</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="about.html">About Us ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="overview.html">Overview & FAQs</a></li>
+            <li><a href="history.html">Our History</a></li>
+            <li><a href="bom-pta.html">Our BOM & PTA</a></li>
+            <li><a href="service-charter.html">Service Charter</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="alumni.html">Alumni Community</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Academics ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="teachers.html">Our Teachers</a></li>
+            <li><a href="kcse_results.html">KCSE Results</a></li>
+            <li><a href="kcse-timetable.html">KCSE Timetable</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Updates ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="news.html">News & Articles</a></li>
+            <li><a href="tenders.html">Tenders</a></li>
+            <li><a href="jobs.html">Job Vacancies</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">CBE ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="cbe.html">Pathways Offered</a></li>
+            <li><a href="admission.html">Admission & Process</a></li>
+            <li><a href="fees.html">Fee Structure</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="enrol.html" class="btn-enrol active">Enrol</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero enrol-hero">
+    <div class="hero-content">
+      <h2>Join <span>St. David Kingdom Academy</span></h2>
+      <p>Where academic excellence meets character and purpose.</p>
+    </div>
+  </section>
+
+  <!-- ENROLL FORM -->
+  <section class="enrol-section" data-animate>
+    <div class="container">
+      <img src="images/school1.jpg" alt="Students learning">
+      <div>
+        <h2>Enrollment Form</h2>
+        <p>Kindly fill in the form below to start your admission process. Our team will contact you for the next steps.</p>
+
+        <form action="https://formspree.io/f/mzzjldyk" method="POST" class="enrol-form">
+          <div class="form-group">
+            <label>Student's Full Name *</label>
+            <input type="text" name="student_name" required>
+          </div>
+
+          <div class="form-group">
+            <label>Class Applying For *</label>
+            <select name="class" required>
+              <option value="">Select Class</option>
+              <option>Grade 7</option>
+              <option>Grade 8</option>
+              <option>Form 1</option>
+              <option>Form 2</option>
+              <option>Form 3</option>
+              <option>Form 4</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Parent / Guardian Name *</label>
+            <input type="text" name="parent_name" required>
+          </div>
+
+          <div class="form-group">
+            <label>Parent / Guardian Phone *</label>
+            <input type="tel" name="phone" required pattern="[0-9]{10}" placeholder="07XXXXXXXX">
+          </div>
+
+          <div class="form-group">
+            <label>Residence / Location *</label>
+            <input type="text" name="residence" required>
+          </div>
+
+          <button type="submit" class="btn">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <h3>Contact Us</h3>
+        <p>📞 0745365756<br>📧 dadrisdesigners@gmail.com</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <p>Facebook | Twitter | Instagram</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 St. David Kingdom Academy. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

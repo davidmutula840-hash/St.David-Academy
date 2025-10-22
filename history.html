@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our History - Makongeni Secondary School</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      background-color: #0d47a1;
+      color: #fff;
+      padding: 15px 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('images/history-banner.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 42px;
+    }
+
+    /* History Timeline */
+    .history-section {
+      max-width: 900px;
+      margin: 50px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .timeline {
+      position: relative;
+      margin: 20px 0;
+      padding-left: 30px;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: #0d47a1;
+    }
+    .timeline-item {
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -3px;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      background: #ffcc00;
+      border: 3px solid #0d47a1;
+      border-radius: 50%;
+    }
+    .timeline-item h3 {
+      margin: 0;
+      color: #0d47a1;
+    }
+    .timeline-item p {
+      margin-top: 5px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="overview.html">Overview</a>
+      <a href="history.html">School History</a>
+      <a href="bom_pta.html">BOM & PTA</a>
+      <a href="service-charter.html">Service Charter</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Our History</h1>
+  </section>
+
+  <section class="history-section">
+    <h2>Journey Through Time</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>1985 - Founding</h3>
+        <p>Makongeni Secondary School was founded to provide quality education to the growing community of Makongeni. It began with only 50 students and 4 teachers.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>1995 - Expansion</h3>
+        <p>The school expanded to include a new science laboratory and a library, marking a new era of academic excellence.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>2005 - Excellence Recognized</h3>
+        <p>Makongeni Secondary became one of the top-performing schools in the county, achieving excellence in both academics and co-curricular activities.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>2020 - Digital Era</h3>
+        <p>The school embraced technology by integrating e-learning platforms and building a computer lab for students.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Makongeni Secondary School | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Alumni Network | St. David Kingdom Academy</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 15px 0;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('images/alumni-banner.jpg') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    /* Form Section */
+    .form-container {
+      max-width: 700px;
+      background: white;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .form-container h2 {
+      text-align: center;
+      color: #1e3a8a;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      background: #1e3a8a;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-top: 15px;
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffd700;
+      color: #1e3a8a;
+    }
+
+    /* Footer */
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="academics.html">Academics</a>
+    <a href="updates.html">Updates</a>
+    <a href="cbe.html">CBE</a>
+    <a href="contact.html">Contact</a>
+    <a href="enrol.html">Enrol</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Join Our Alumni Network</h1>
+    <p>Reconnect, inspire, and make an impact on the next generation.</p>
+  </section>
+
+  <!-- Form Section -->
+  <div class="form-container">
+    <h2>Alumni Registration Form</h2>
+    <form action="https://formspree.io/f/mzzjldyk" method="post">
+      <label>Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Year of Graduation:</label>
+      <input type="text" id="year" placeholder="e.g. 2021" required>
+
+      <label>Contact Number:</label>
+      <input type="tel" id="phone" required>
+
+      <label>Email Address:</label>
+      <input type="email" id="email" required>
+
+      <label>Current Occupation:</label>
+      <input type="text" id="occupation" required>
+
+      <label>Message:</label>
+      <textarea id="message" placeholder="Write a short message..."></textarea>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 St. David Kingdom Academy | Designed by Dadris Designers
+  </footer>
+
+  <script>
+    document.getElementById('alumniForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for registering! Your information has been submitted.');
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

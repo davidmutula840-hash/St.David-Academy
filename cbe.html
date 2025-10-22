@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CBE | St. David Kingdom Academy</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #0a2a43;
+      color: #fff;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    h1 {
+      color: #0a2a43;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #0a2a43;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background: #c8a600;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e0b800;
+    }
+
+    /* Modal styling */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 10;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .modal-content {
+      background: #fff;
+      margin: 10% auto;
+      padding: 20px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 700px;
+      text-align: left;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .close {
+      float: right;
+      font-size: 22px;
+      cursor: pointer;
+      color: #333;
+    }
+
+    .downloads {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .downloads a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border-radius: 25px;
+      background: #0a2a43;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .downloads a:hover {
+      background: #c8a600;
+    }
+
+    footer {
+      background: #0a2a43;
+      color: #fff;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>St. David Kingdom Academy</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="academics.html">Academics</a>
+      <a href="updates.html">Updates</a>
+      <a href="cbe.html" style="color:#e0b800;">CBE</a>
+      <a href="enrol.html">Enrol</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Competency-Based Education (CBE)</h1>
+    <p>At St. David Kingdom Academy, we nurture learners through a competency-based approach focusing on skills, creativity, and innovation.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Pathways Offered</h3>
+        <p>Diverse CBC pathways designed to suit every learner’s strengths and goals.</p>
+        <a href="#" class="btn" onclick="openModal('pathwaysModal')">View More</a>
+      </div>
+
+      <div class="card">
+        <h3>Admission & Process</h3>
+        <p>Simple and transparent admission for all eligible learners.</p>
+        <a href="#" class="btn" onclick="openModal('admissionModal')">View More</a>
+      </div>
+
+      <div class="card">
+        <h3>Fee Structure</h3>
+        <p>Affordable and fair fees ensuring quality education for all families.</p>
+        <a href="#" class="btn" onclick="openModal('feesModal')">View More</a>
+      </div>
+    </div>
+
+    <div class="downloads">
+      <h2>Downloads</h2>
+      <a href="files/Physics-Form-3-Notes-Teacher.co_.ke.pdf" download>📄 Download Full Fee Structure</a>
+      <a href="files/My resume.pdf" download>📝 Download Admission Form</a>
+    </div>
+  </div>
+
+  <!-- Pathways Modal -->
+  <div id="pathwaysModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('pathwaysModal')">&times;</span>
+      <h2>Pathways Offered</h2>
+      <ul>
+        <li><b>Arts & Sports Pathway:</b> For learners talented in music, fine arts, or athletics.</li>
+        <li><b>STEM Pathway:</b> Focuses on science, technology, engineering, and mathematics.</li>
+        <li><b>Social Sciences Pathway:</b> For learners interested in history, economics, and social studies.</li>
+        <li><b>Technical & Vocational Pathway:</b> Includes practical skills like electricals, plumbing, and design.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Admission Modal -->
+  <div id="admissionModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('admissionModal')">&times;</span>
+      <h2>Admission & Process</h2>
+      <p><b>Step 1:</b> Pick the admission form from the school office or download it.</p>
+      <p><b>Step 2:</b> Attach all required documents (Birth Certificate, KCPE results, and previous report form).</p>
+      <p><b>Step 3:</b> Submit the completed form for review.</p>
+      <p><b>Step 4:</b> Receive an admission letter and orientation details.</p>
+    </div>
+  </div>
+
+  <!-- Fees Modal -->
+  <div id="feesModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('feesModal')">&times;</span>
+      <h2>Fee Structure</h2>
+      <table border="1" cellpadding="10" cellspacing="0" style="width:100%; border-collapse:collapse;">
+        <tr style="background:#0a2a43; color:white;">
+          <th>Class</th>
+          <th>Term</th>
+          <th>Amount (KES)</th>
+        </tr>
+        <tr>
+          <td>Junior Secondary (Grade 7–9)</td>
+          <td>Per Term</td>
+          <td>18,000</td>
+        </tr>
+        <tr>
+          <td>Senior Secondary (Form 1–4)</td>
+          <td>Per Term</td>
+          <td>22,000</td>
+        </tr>
+        <tr>
+          <td>Day Scholars</td>
+          <td>Per Term</td>
+          <td>15,000</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 St. David Kingdom Academy | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = 'block';
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+
+    window.onclick = function(event) {
+      const modals = document.querySelectorAll('.modal');
+      modals.forEach(modal => {
+        if (event.target == modal) {
+          modal.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
+
+
