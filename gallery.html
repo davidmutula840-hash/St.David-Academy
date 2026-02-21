@@ -1,165 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>School Gallery - St. David Kingdom Academy</title>
-  <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-      margin: 0;
-      background-color: #f5f5f5;
-      color: #333;
-    }
-
-    /* ===== NAVBAR ===== */
-    header {
-      background-color: #0d47a1;
-      color: #fff;
-      padding: 15px 0;
-    }
-    nav {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 25px;
-    }
-    nav a {
-      color: #fff;
-      text-decoration: none;
-      font-weight: 600;
-      transition: color 0.3s;
-    }
-    nav a:hover {
-      color: #ffcc00;
-    }
-
-    /* ===== HERO ===== */
-    .hero {
-      background: url('images/gallery-banner.jpg') no-repeat center center/cover;
-      color: white;
-      text-align: center;
-      padding: 100px 20px;
-      position: relative;
-    }
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.4);
-    }
-    .hero h1 {
-      position: relative;
-      z-index: 1;
-      font-size: 42px;
-    }
-
-    /* ===== GALLERY SECTION ===== */
-    section {
-      max-width: 1100px;
-      margin: 50px auto;
-      padding: 20px;
-      background: white;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    }
-
-    h2 {
-      text-align: center;
-      color: #0d47a1;
-      margin-bottom: 30px;
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-
-    .gallery-item {
-      position: relative;
-      overflow: hidden;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      transition: transform 0.4s ease;
-    }
-
-    .gallery-item:hover img {
-      transform: scale(1.08);
-    }
-
-    /* ===== FOOTER ===== */
-    footer {
-      background-color: #0d47a1;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      margin-top: 50px;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery - Dadris Designers Academy</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
-  <!-- ===== HEADER ===== -->
+  <!-- Header -->
   <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="overview.html">Overview</a>
-      <a href="history.html">History</a>
-      <a href="bom-pta.html">B.O.M & P.T.A</a>
-      <a href="service-charter.html">Service Charter</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="container header-container">
+      <h1 class="logo">Dadris Designers Academy</h1>
+      <nav>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <ul id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="enrol.html" class="btn">Enrol Now</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <!-- ===== HERO SECTION ===== -->
-  <div class="hero">
-    <h1>School Gallery</h1>
-  </div>
+  <!-- Gallery Section -->
+  <section class="gallery-section">
+    <div class="container">
+      <h2>Our Gallery</h2>
+      <p>Explore the vibrant life at Dadris Designers Academy — classrooms, activities, and special events that make learning exciting.</p>
 
-  <!-- ===== GALLERY SECTION ===== -->
-  <section>
-    <h2>Moments at St. David Kingdom Academy</h2>
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="images/gallery1.jpg" alt="School Assembly">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery2.jpg" alt="Science Lab">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery3.jpg" alt="Sports Day">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery4.jpg" alt="Computer Lab">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery5.jpg" alt="Students in Class">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery6.jpg" alt="Teachers Meeting">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery7.jpg" alt="School Compound">
-      </div>
-      <div class="gallery-item">
-        <img src="images/gallery8.jpg" alt="Drama Club">
+      <div class="gallery-grid">
+        <img src="images/classroom.jpg.jpg" alt="Classroom" class="gallery-img" />
+        <img src="images/sports.jpg.jpg" alt="Sports" class="gallery-img" />
+        <img src="images/arts.jpg.jpg" alt="Art Activities" class="gallery-img" />
+        <img src="images/science.jpg.jpg" alt="Science Lab" class="gallery-img" />
+        <img src="images/music.jpg.jpg" alt="Music & Drama" class="gallery-img" />
+        <img src="images/event.jpg.jpg" alt="School Event" class="gallery-img" />
       </div>
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="Expanded view" />
+  </div>
+
+  <!-- Footer -->
   <footer>
-    <p>&copy; 2025 St. David Kingdom Academy | All Rights Reserved</p>
+    <div class="container">
+      <p>&copy; 2025 Dadris Designers Academy. All rights reserved.</p>
+    </div>
   </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Hamburger Menu
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    // Lightbox Effect
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.querySelector(".lightbox-img");
+    const closeBtn = document.querySelector(".close");
+
+    document.querySelectorAll(".gallery-img").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightbox.style.display = "flex";
+        lightboxImg.src = img.src;
+      });
+    });
+
+    closeBtn.addEventListener("click", () => {
+      lightbox.style.display = "none";
+    });
+
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) lightbox.style.display = "none";
+    });
+  </script>
+
+  <!-- Floating Call Button -->
+<a href="tel:0745365756" class="call-float" aria-label="Call Dadris Designers Academy">
+  <img src="images/callicon.jpg.jpg" alt="Call Us">
+</a>
+
+
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/254745365756" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <img src="images/whastapp.jpg.jpg" alt="WhatsApp">
+</a>
 
 </body>
 </html>
+

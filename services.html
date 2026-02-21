@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Programs - Dadris Designers Academy</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <h1 class="logo">Dadris Designers Academy</h1>
+      <nav>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <ul id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="enrol.html" class="btn">Enrol Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <div class="container">
+      <h2>Our Programs</h2>
+      <p class="intro-text">
+        At Dadris Designers Academy, we offer quality education under both the 8-4-4 and CBC systems. 
+        Our programs emphasize academic excellence, creativity, and holistic personal development.
+      </p>
+
+      <div class="services-cards">
+        <div class="card">
+          <img src="images/form34.jpg.jpg" alt="Form 3 & 4 (8-4-4)" />
+          <h3>Form 3 & 4 (8-4-4)</h3>
+          <p>
+            Comprehensive secondary education with strong academic guidance, extracurricular
+            activities, and personalized student mentorship to ensure success in KCSE and beyond.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="images/event.jpg.jpg" alt="CBC Senior Students" />
+          <h3>CBC Senior Students</h3>
+          <p>
+            Competency-Based Curriculum designed to equip learners with 21st-century skills
+            through project-based and hands-on learning experiences.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="images/science.jpg.jpg" alt="STEM Program" />
+          <h3>STEM Program</h3>
+          <p>
+            Encouraging innovation through science, technology, engineering, and mathematics.
+            Students engage in practical experiments and real-world problem-solving.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="images/sports.jpg.jpg" alt="Sports & Extracurricular" />
+          <h3>Sports & Extracurricular</h3>
+          <p>
+            We nurture well-rounded students through participation in sports, music, art,
+            drama, and leadership clubs that build teamwork and confidence.
+          </p>
+        </div>
+      </div>
+
+      <a href="enrol.html" class="btn">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Dadris Designers Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Hamburger Menu Functionality
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+
+  <!-- Floating Call Button -->
+<a href="tel:0745365756" class="call-float" aria-label="Call Dadris Designers Academy">
+  <img src="images/callicon.jpg.jpg" alt="Call Us">
+</a>
+
+
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/254745365756" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <img src="images/whastapp.jpg.jpg" alt="WhatsApp">
+</a>
+
+</body>
+</html>

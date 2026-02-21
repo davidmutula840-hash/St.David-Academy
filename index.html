@@ -2,479 +2,165 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>St. David Kingdom Academy</title>
-
-  <!-- Google fonts (optional) -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-
-  <!-- All styles are inline so page is self-contained -->
-  <style>
-    :root{
-      --navy:#0a2a43;
-      --gold:#c8a600;
-      --muted:#6b7280;
-      --bg:#f8fafc;
-      --card-bg:#ffffff;
-    }
-
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;
-      font-family:'Poppins',sans-serif;
-      background:var(--bg);
-      color:#222;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-    }
-
-    /* header / navbar */
-    header{
-      background:var(--navy);
-      color:white;
-      position:sticky;
-      top:0;
-      z-index:1000;
-      box-shadow:0 2px 6px rgba(0,0,0,0.08);
-    }
-    .header-inner{
-      max-width:1100px;
-      margin:0 auto;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:20px;
-      padding:12px 16px;
-    }
-    .logo{
-      display:flex;
-      gap:12px;
-      align-items:center;
-      text-decoration:none;
-      color:white;
-    }
-    .logo img{
-      width:48px;
-      height:48px;
-      object-fit:cover;
-      border-radius:6px;
-      background:#fff;
-    }
-    .logo h1{
-      font-size:18px;
-      margin:0;
-      line-height:1;
-      font-weight:600;
-    }
-
-    /* nav links */
-    nav ul{
-      display:flex;
-      gap:14px;
-      list-style:none;
-      margin:0;
-      padding:0;
-      align-items:center;
-    }
-
-    nav a{
-      color:white;
-      text-decoration:none;
-      padding:8px 10px;
-      border-radius:6px;
-      font-weight:600;
-      font-size:14px;
-    }
-    nav a:focus, nav a:hover{ background: rgba(255,255,255,0.06); outline:none; }
-
-    /* dropdown */
-    .dropdown{
-      position:relative;
-    }
-    .dropdown > button{
-      all:unset;
-      color:white;
-      cursor:pointer;
-      padding:8px 10px;
-      border-radius:6px;
-      font-weight:600;
-      font-size:14px;
-    }
-    .dropdown > button:focus, .dropdown > button:hover{ background: rgba(255,255,255,0.06); }
-    .dropdown-menu{
-      position:absolute;
-      top:calc(100% + 6px);
-      left:0;
-      min-width:220px;
-      background:var(--card-bg);
-      color:#111;
-      border-radius:8px;
-      box-shadow:0 8px 20px rgba(0,0,0,0.12);
-      display:none;
-      padding:8px 0;
-      z-index:2000;
-    }
-    .dropdown-menu a{
-      display:block;
-      padding:10px 14px;
-      color:#0a2a43;
-      text-decoration:none;
-      font-weight:500;
-      font-size:14px;
-    }
-    .dropdown-menu a:hover{ background:#f3f4f6; }
-
-    /* mobile menu toggle */
-    .menu-toggle{
-      display:none;
-      background:transparent;
-      border:2px solid rgba(255,255,255,0.12);
-      padding:6px 10px;
-      border-radius:6px;
-      cursor:pointer;
-      color:white;
-      font-weight:700;
-    }
-
-    /* hero */
-    .hero{
-      max-width:1100px;
-      margin:26px auto;
-      padding:36px 16px;
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:20px;
-      align-items:center;
-    }
-    .hero-card{
-      background:linear-gradient(180deg, rgba(10,42,67,0.95), rgba(10,42,67,0.95)), url('images/hero.jpg');
-      background-size:cover;
-      background-position:center;
-      color:white;
-      border-radius:12px;
-      padding:36px;
-      box-shadow:0 8px 30px rgba(2,6,23,0.25);
-    }
-    .hero-card h2{ margin:0 0 10px 0; font-size:28px; }
-    .hero-card p{ margin:0 0 16px 0; color: #fde9a6; font-weight:500; }
-
-    .btn{
-      display:inline-block;
-      background:var(--gold);
-      color:var(--navy);
-      padding:10px 16px;
-      border-radius:999px;
-      text-decoration:none;
-      font-weight:700;
-      box-shadow:0 3px 8px rgba(200,166,0,0.12);
-    }
-    .btn:focus{ outline:2px solid rgba(200,166,0,0.35); }
-
-    /* sections */
-    section { max-width:1100px; margin:30px auto; padding:0 16px; }
-    .card-row{
-      display:grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
-      gap:18px;
-      align-items:start;
-    }
-    .content-card{
-      background:var(--card-bg);
-      padding:18px;
-      border-radius:10px;
-      box-shadow:0 6px 18px rgba(10,42,67,0.06);
-    }
-    .content-card img{ width:100%; height:160px; object-fit:cover; border-radius:8px; display:block; }
-
-    h2.section-title{ color:var(--navy); margin:0 0 10px 0; }
-    p.lead{ color:var(--muted); line-height:1.6; }
-
-    /* CTA */
-    .cta{
-      text-align:center;
-      background:linear-gradient(90deg, rgba(250,250,250,0.85), rgba(250,250,250,0.85));
-      padding:28px 16px;
-      border-radius:10px;
-      margin-bottom:30px;
-    }
-
-    /* footer */
-    footer{ background:var(--navy); color:white; padding:26px 16px; margin-top:40px; }
-    .footer-inner{ max-width:1100px; margin:0 auto; display:flex; gap:20px; flex-wrap:wrap; justify-content:space-between; }
-    .footer-inner h3{ margin:0 0 8px 0; font-size:16px; }
-    .footer-inner p, .footer-inner a{ color:#e6eef7; margin:0; text-decoration:none; font-size:14px; }
-
-    /* small devices */
-    @media (max-width:880px){
-      nav ul{ display:none; position: absolute; right:16px; top:64px; background:var(--navy); padding:10px; border-radius:8px; flex-direction:column; width:220px; }
-      nav ul.show{ display:flex; }
-      .menu-toggle{ display:inline-block; }
-      .dropdown-menu{ position:static; box-shadow:none; margin-top:6px; }
-      .hero-card{ padding:22px; }
-    }
-
-    /* accessibility focus */
-    a:focus, button:focus { outline: 3px solid rgba(34,80,128,0.15); outline-offset:2px; }
-
-    /* small animation reveal */
-    [data-animate]{ opacity:0; transform:translateY(18px); transition: all 600ms cubic-bezier(.2,.9,.2,1); }
-    [data-animate].show{ opacity:1; transform:none; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dadris Designers Academy</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <!-- Header -->
   <header>
-    <div class="header-inner">
-      <a class="logo" href="index.html" aria-label="St. David Kingdom Academy home">
-        <img src="images/logo.jpg" alt="St David Kingdom Academy logo">
-        <h1>St. David Kingdom Academy</h1>
-      </a>
+    <div class="container header-container">
+      <h1 class="logo">Dadris Designers Academy</h1>
 
-      <nav aria-label="Primary Navigation">
-        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">☰</button>
-
-        <ul id="primaryNav">
+      <nav aria-label="Main navigation">
+        <ul id="nav-links">
           <li><a href="index.html" class="active">Home</a></li>
-
-          <li class="dropdown" data-dropdown>
-            <button aria-haspopup="true" aria-expanded="false">About Us ▾</button>
-            <div class="dropdown-menu" role="menu" aria-hidden="true">
-              <a href="overview.html">Overview & FAQs</a>
-              <a href="history.html">Our History</a>
-              <a href="bom-pta.html">Our BOM & PTA</a>
-              <a href="service-charter.html">Service Charter</a>
-              <a href="gallery.html">Gallery</a>
-              <a href="alumni.html">Alumni Community</a>
-            </div>
-          </li>
-
-          <li class="dropdown" data-dropdown>
-            <button aria-haspopup="true" aria-expanded="false">Academics ▾</button>
-            <div class="dropdown-menu" role="menu" aria-hidden="true">
-              <a href="departments.html">Departments</a>
-              <a href="teachers.html">Our Teachers</a>
-              <a href="kcse_results.html">KCSE Results</a>
-              <a href="kcse_timetable.html">KCSE Timetable</a>
-            </div>
-          </li>
-
-          <li class="dropdown" data-dropdown>
-            <button aria-haspopup="true" aria-expanded="false">Updates ▾</button>
-            <div class="dropdown-menu" role="menu" aria-hidden="true">
-              <a href="events.html">Upcoming Events</a>
-              <a href="news.html">News & Articles</a>
-              <a href="tenders.html">Tenders</a>
-              <a href="jobs.html">Job Vacancies</a>
-            </div>
-          </li>
-
-          <li class="dropdown" data-dropdown>
-            <button aria-haspopup="true" aria-expanded="false">CBE ▾</button>
-            <div class="dropdown-menu" role="menu" aria-hidden="true">
-              <a href="cbe.html">CBE Home</a>
-              <a href="cbe.html">Pathways Offered</a>
-              <a href="cbe.html">Admission & Process</a>
-              <a href="cbe.html">Fee Structure</a>
-            </div>
-          </li>
-
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="enrol.html" class="btn" style="background:transparent;color:white;border:2px solid rgba(255,255,255,0.12);">Enrol</a></li>
+          <li><a href="enrol.html" class="btn">Enrol Now</a></li>
         </ul>
       </nav>
+
+      <div class="hamburger" id="hamburger">&#9776;</div>
     </div>
   </header>
 
-  <!-- HERO -->
-  <main>
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero-card" data-animate>
-        <h2 id="heroTitle">Welcome to <span style="color:var(--gold);">St. David Kingdom Academy</span></h2>
-        <p>Nurturing excellence and character through quality education.</p>
-        <a href="enrol.html" class="btn" aria-label="Enroll now">Enroll Now</a>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>Welcome to Dadris Designers Academy</h2>
+      <p>Enroll for Form 3, Form 4, and CBC Senior Students. Quality education for a bright future!</p>
+
+      <!-- Countdown -->
+      <div class="countdown" id="countdown">
+        <div><span id="days">0</span>Days</div>
+        <div><span id="hours">0</span>Hours</div>
+        <div><span id="minutes">0</span>Minutes</div>
+        <div><span id="seconds">0</span>Seconds</div>
       </div>
-    </section>
 
-    <!-- About -->
-    <section class="about" aria-labelledby="aboutTitle">
-      <div class="content-card" data-animate>
-        <h2 id="aboutTitle" class="section-title">About Our School</h2>
-        <p class="lead">St. David Kingdom Academy is a secondary school committed to academic excellence, discipline, and character formation. We provide a safe and supportive environment for learners to thrive.</p>
-        <div class="card-row" style="margin-top:14px;">
-          <div class="content-card">
-            <img src="images/school1.jpg" alt="School campus">
-            <h3 style="margin-top:12px;color:var(--navy)">Our Vision</h3>
-            <p class="lead" style="margin:0">To be a centre of academic excellence and character formation for future leaders.</p>
-          </div>
-          <div class="content-card">
-            <img src="images/school2.jpg" alt="Students learning">
-            <h3 style="margin-top:12px;color:var(--navy)">Our Mission</h3>
-            <p class="lead" style="margin:0">To provide holistic education that empowers learners intellectually, socially and spiritually.</p>
-          </div>
-        </div>
-        <p style="margin-top:14px"><a href="about.html" class="btn">Learn More</a></p>
-      </div>
-    </section>
+      <a href="enrol.html" class="btn">Enrol Now</a>
+      <p class="contact">Contact/WhatsApp: 0745365756</p>
 
-    <!-- Academics -->
-    <section class="academics" aria-labelledby="academicsTitle">
-      <div data-animate>
-        <h2 id="academicsTitle" class="section-title">Our Academics</h2>
-        <p class="lead">We offer a balanced curriculum that prepares students for national examinations and life beyond school under both CBC and senior secondary systems.</p>
-
-        <div class="card-row" style="margin-top:14px;">
-          <div class="content-card">
-            <img src="images/students1.jpg" alt="students in class">
-            <h3 style="margin-top:12px;color:var(--navy)">Departments</h3>
-            <p class="lead" style="margin:0">Strong subject departments with committed teachers and practical learning facilities.</p>
-            <p style="margin-top:10px"><a href="departments.html" class="btn">View Departments</a></p>
-          </div>
-
-          <div class="content-card">
-            <img src="images/library1.jpg" alt="library">
-            <h3 style="margin-top:12px;color:var(--navy)">Teachers</h3>
-            <p class="lead" style="margin:0">A dedicated team of professionals focused on learner-centred teaching.</p>
-            <p style="margin-top:10px"><a href="teachers.html" class="btn">Meet Our Teachers</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Updates -->
-    <section class="updates" aria-labelledby="updatesTitle">
-      <div data-animate>
-        <h2 id="updatesTitle" class="section-title">Latest Updates</h2>
-        <div class="card-row" style="margin-top:14px;">
-          <article class="content-card" aria-labelledby="eventsTitle">
-            <img src="images/class1.jpg" alt="school events">
-            <h3 id="eventsTitle" style="color:var(--navy)">Upcoming School Events</h3>
-            <p class="lead">Stay informed about events, examinations and celebrations at the school.</p>
-            <p style="margin-top:10px"><a href="events.html" class="btn">View Events</a></p>
-          </article>
-
-          <article class="content-card" aria-labelledby="newsTitle">
-            <img src="images/gallery1.jpg" alt="school news">
-            <h3 id="newsTitle" style="color:var(--navy)">News & Articles</h3>
-            <p class="lead">Read recent news, success stories and feature articles about the school community.</p>
-            <p style="margin-top:10px"><a href="news.html" class="btn">Read News</a></p>
-          </article>
-
-          <article class="content-card" aria-labelledby="tendersTitle">
-            <img src="images/gallery2.jpg" alt="tenders">
-            <h3 id="tendersTitle" style="color:var(--navy)">Tenders & Vacancies</h3>
-            <p class="lead">Open tenders and job opportunities are listed here for suppliers and applicants.</p>
-            <p style="margin-top:10px"><a href="tenders.html" class="btn">See Tenders</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta" aria-labelledby="ctaTitle" data-animate>
-      <h2 id="ctaTitle">Join Our Academic Community</h2>
-      <p class="lead">Be part of a vibrant school focused on academic excellence and moral integrity.</p>
-      <p style="margin-top:12px"><a href="enrol.html" class="btn">Enroll Today</a></p>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div>
-        <h3>Contact Us</h3>
-        <p>📞 0745365756<br>📧 dadrisdesigners@gmail.com</p>
-      </div>
-      <div>
-        <h3>Quick Links</h3>
-        <p><a href="about.html">About</a><br><a href="academics.html">Academics</a><br><a href="updates.html">Updates</a><br><a href="contact.html">Contact</a></p>
-      </div>
-      <div>
-        <h3>Follow Us</h3>
-        <p>Facebook | Twitter | Instagram</p>
-      </div>
+      <P>Free Uniform and 20% Fee discount, Few slots Available.</P>
     </div>
-    <p style="text-align:center; margin-top:14px; opacity:0.9;">© 2025 St. David Kingdom Academy. All Rights Reserved.</p>
+  </section>
+
+  <!-- About Preview -->
+  <section class="about-preview">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>Dadris Designers Academy is committed to providing high-quality education for both 8-4-4 and CBC students. We focus on holistic development, ensuring students excel academically, creatively, and socially.</p>
+      <a href="about.html" class="btn">Read More</a>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="services-preview">
+    <div class="container">
+      <h2>Our Programs</h2>
+      <div class="services-cards">
+        <div class="card">
+          <img src="images/form34.jpg.jpg" alt="Form 3 & 4">
+          <h3>Form 3 & 4 (8-4-4)</h3>
+          <p>Quality secondary education with strong academic support and extracurricular activities.</p>
+        </div>
+        <div class="card">
+          <img src="images/cbc.jpg.jpg" alt="CBC Senior Students">
+          <h3>CBC Senior Students</h3>
+          <p>Modern curriculum with personalized learning to prepare students for the future.</p>
+        </div>
+      </div>
+      <a href="services.html" class="btn">See All Programs</a>
+    </div>
+  </section>
+
+  <!-- Gallery Preview -->
+  <section class="gallery-preview">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-images">
+        <img src="images/classroom.jpg.jpg" alt="Classroom">
+        <img src="images/sports.jpg.jpg" alt="Sports">
+        <img src="images/arts.jpg.jpg" alt="Art Activities">
+        <img src="images/science.jpg.jpg" alt="Science">
+      </div>
+      <a href="gallery.html" class="btn">View More</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Dadris Designers Academy. All rights reserved.</p>
+      <p>Email: dadrisdesigner@gmail.com | Location: Lunga, Relly, Nairobi</p>
+    </div>
   </footer>
 
-  <!-- JavaScript: dropdowns, mobile menu, reveal on scroll -->
+  <!-- JS -->
   <script>
-    (function(){
-      // helper
-      const $ = sel => document.querySelector(sel);
-      const $$ = sel => Array.from(document.querySelectorAll(sel));
+    // Hamburger toggle (matches your CSS)
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
 
-      // mobile menu toggle
-      const menuToggle = document.getElementById('menuToggle');
-      const primaryNav = document.getElementById('primaryNav');
-      menuToggle.addEventListener('click', () => {
-        const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!expanded));
-        primaryNav.classList.toggle('show');
-      });
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
 
-      // dropdowns: allow open on click (aria) and close others
-      const dropdowns = $$('[data-dropdown]');
-      dropdowns.forEach(drop => {
-        const btn = drop.querySelector('button');
-        const menu = drop.querySelector('.dropdown-menu');
-        btn.addEventListener('click', (e) => {
-          const isOpen = btn.getAttribute('aria-expanded') === 'true';
-          // close all
-          dropdowns.forEach(d => {
-            d.querySelector('button').setAttribute('aria-expanded','false');
-            d.querySelector('.dropdown-menu').style.display = 'none';
-            d.querySelector('.dropdown-menu').setAttribute('aria-hidden','true');
-          });
-          if(!isOpen){
-            btn.setAttribute('aria-expanded','true');
-            menu.style.display = 'block';
-            menu.setAttribute('aria-hidden','false');
-          } else {
-            btn.setAttribute('aria-expanded','false');
-            menu.style.display = 'none';
-            menu.setAttribute('aria-hidden','true');
-          }
-        });
-
-        // keyboard accessibility: close on Escape
-        btn.addEventListener('keydown', (ev) => {
-          if(ev.key === 'Escape'){
-            btn.setAttribute('aria-expanded','false');
-            menu.style.display = 'none';
-            menu.setAttribute('aria-hidden','true');
-            btn.focus();
-          }
-        });
-      });
-
-      // close menus clicking outside
-      document.addEventListener('click', (e) => {
-        if(!e.target.closest('[data-dropdown]')){
-          dropdowns.forEach(d => {
-            const btn = d.querySelector('button');
-            const menu = d.querySelector('.dropdown-menu');
-            btn.setAttribute('aria-expanded','false');
-            menu.style.display = 'none';
-            menu.setAttribute('aria-hidden','true');
-          });
+    // Close menu when a link is clicked (mobile)
+    document.querySelectorAll('#nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 768) {
+          navLinks.classList.remove('active');
         }
       });
+    });
 
-      // reveal on scroll
-      const revealEls = $$('[data-animate]');
-      const reveal = () => {
-        const bottom = window.innerHeight - 80;
-        revealEls.forEach(el => {
-          const r = el.getBoundingClientRect();
-          if(r.top < bottom) el.classList.add('show');
-        });
-      };
-      window.addEventListener('scroll', reveal);
-      window.addEventListener('resize', reveal);
-      // initial run
-      reveal();
+    // Countdown timer
+    const daysEl = document.getElementById('days');
+    const hoursEl = document.getElementById('hours');
+    const minutesEl = document.getElementById('minutes');
+    const secondsEl = document.getElementById('seconds');
 
-    })();
+    function updateCountdown() {
+      const targetDate = new Date('January 10, 2026 00:00:00').getTime();
+      const now = new Date().getTime();
+      const diff = targetDate - now;
+
+      if (diff <= 0) {
+        document.getElementById('countdown').innerHTML = '<div>Enrollment is Open!</div>';
+        clearInterval(timer);
+        return;
+      }
+
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+      daysEl.textContent = d;
+      hoursEl.textContent = h;
+      minutesEl.textContent = m;
+      secondsEl.textContent = s;
+    }
+
+    const timer = setInterval(updateCountdown, 1000);
+    updateCountdown();
   </script>
+
+  <!-- Floating Call Button -->
+<a href="tel:0745365756" class="call-float" aria-label="Call Dadris Designers Academy">
+  <img src="images/callicon.jpg.jpg" alt="Call Us">
+</a>
+
+
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/254745365756" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <img src="images/whastapp.jpg.jpg" alt="WhatsApp">
+</a>
+
 </body>
 </html>
+
